@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dahan.com</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <img class="page-bg" src="images/bg.png" alt="" />
+
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main id="artboard">
+
+      <!-- ===== SCENE 1: HOME ===== -->
+      <section class="scene show" id="home">
+
+        <!-- desktop + iPad -->
+        <div class="group" id="home-art">
+          <img class="layer float float-3" id="cloud-under" src="images/cloud-under.png" alt="" />
+          <img class="layer" id="board" src="images/board.png" alt="" />
+          <img class="layer float float-2" id="swoosh" src="images/swoosh.png" alt="" />
+          <img class="layer float float-1" id="dahan" src="images/dahan.png" alt="Dahan" />
+          <img class="layer float float-4" id="star4-a" src="images/star4-a.png" alt="" />
+          <img class="layer float float-2" id="star5" src="images/star5.png" alt="" />
+          <img class="layer float float-1" id="star4-b" src="images/star4-b.png" alt="" />
+          <img class="layer float float-3" id="heart" src="images/heart.png" alt="" />
+          <img class="layer float float-4" id="me" src="images/me.png" alt="my avatar" />
+          <img class="layer float float-2" id="cat" src="images/cat.png" alt="my cat" />
+
+          <p class="float float-1" id="portfolio">portfolio</p>
+
+          <a class="start-button float float-3" id="start" href="#about">
+            <img src="images/start.png" alt="" />
+            <span>start</span>
+          </a>
+
+          <img class="layer float float-5 clouds cloud-left-half" src="images/clouds.png" alt="" />
+          <img class="layer float float-5 clouds cloud-right-half" src="images/clouds.png" alt="" />
+        </div>
+
+        <!-- phone -->
+        <div class="phone-art">
+          <img class="m-layer float float-2" src="images/m-swoosh.png" style="left: calc(31.25 * var(--u)); top: calc(273 * var(--u)); width: calc(339.75 * var(--u));" alt="">
+          <img class="m-layer float float-1" src="images/m-dahan.png" style="left: calc(56.5 * var(--u)); top: calc(232.5 * var(--u)); width: calc(294.75 * var(--u));" alt="Dahan">
+          <img class="m-layer float float-4" src="images/m-star4a.png" style="left: calc(34.5 * var(--u)); top: calc(259 * var(--u)); width: calc(36 * var(--u));" alt="">
+          <img class="m-layer float float-2" src="images/m-star5.png" style="left: calc(271.5 * var(--u)); top: calc(300 * var(--u)); width: calc(68.75 * var(--u));" alt="">
+          <img class="m-layer float float-1" src="images/m-star4b.png" style="left: calc(243 * var(--u)); top: calc(332.5 * var(--u)); width: calc(25 * var(--u));" alt="">
+          <img class="m-layer float float-3" src="images/m-heart.png" style="left: calc(8 * var(--u)); top: calc(331 * var(--u)); width: calc(64 * var(--u));" alt="">
+          <img class="m-layer float float-4" src="images/m-me.png" style="left: calc(16.75 * var(--u)); top: calc(372.25 * var(--u)); width: calc(148.25 * var(--u));" alt="my avatar">
+          <img class="m-layer float float-2" src="images/m-cat.png" style="left: calc(262 * var(--u)); top: calc(384 * var(--u)); width: calc(121.5 * var(--u));" alt="my cat">
+
+          <a class="start-button float float-3" id="start-phone" href="#about">
+            <img src="images/m-start.png" alt="" />
+            <span>start</span>
+          </a>
+        </div>
+
+        <!-- phone + iPad -->
+        <img class="layer float float-5 mobile-clouds" src="images/works-clouds.png" alt="" />
+      </section>
+
+
+      <!-- ===== SCENE 2: ABOUT ME ===== -->
+      <section class="scene" id="about">
+
+        <div class="group" id="about-title-group">
+          <img class="layer float float-1" id="about-title" src="images/about-title.png" alt="About me" />
+        </div>
+
+        <img class="layer float float-3" id="cloud-right" src="images/cloud-right.png" alt="" />
+        <img class="layer float float-2" id="cloud-left" src="images/cloud-left.png" alt="" />
+
+        <div class="group" id="about-card">
+          <img class="layer" id="about-board" src="images/about-board.png" alt="" />
+          <article class="about-text">
+            <h2>Hey, I'm Dahan!</h2>
+            <p>A digital media designer with a love for pink, games, animation, and all things creative.</p>
+            <p>Powered by imagination, endless deadlines, and the determination to finish what I started.</p>
+            <p>Currently surviving, creating, and figuring things out along the way.</p>
+          </article>
+          <img class="layer" id="about-cat" src="images/about-cat.png" alt="my cat" />
+        </div>
+
+
+        <!-- desktop -->
+        <div class="group desk-only" id="about-hello">
+          <h2 class="hello">
+            <span class="hello-small">Hey, I'm</span>
+            <span class="hello-big">Dahan!</span>
+          </h2>
+          <p class="note" id="note-1">A digital media designer with a love for pink, games, animation, and all things creative.</p>
+          <p class="note" id="note-2">Powered by imagination, endless deadlines, and the determination to finish what I started.</p>
+          <p class="note" id="note-3">Currently surviving, creating, and figuring things out along the way.</p>
+        </div>
+
+        <!-- phone -->
+        <div class="phone-art">
+          <img class="m-layer float float-1" src="images/m-about-title.png" style="left: calc(34.75 * var(--u)); top: calc(154 * var(--u)); width: calc(317.25 * var(--u));" alt="About me">
+          <img class="m-layer" src="images/m-about-board.png" style="left: calc(47 * var(--u)); top: calc(371.5 * var(--u)); width: calc(301 * var(--u));" alt="">
+          <article class="about-text" id="about-text-phone">
+            <h2>Hey, I'm Dahan!</h2>
+            <p>A digital media designer with a love for pink, games, animation, and all things creative.</p>
+            <p>Powered by imagination, endless deadlines, and the determination to finish what I started.</p>
+            <p>Currently surviving, creating, and figuring things out along the way.</p>
+          </article>
+          <img class="m-layer" src="images/m-about-cat.png" style="left: calc(116.25 * var(--u)); top: calc(551.75 * var(--u)); width: calc(144.25 * var(--u));" alt="my cat">
+        </div>
+
+        <img class="layer float float-5 mobile-clouds" src="images/works-clouds.png" alt="" />
+
+        <div id="tv-zone">
+          <img class="tv" src="images/tv-me-0.png" style="--w: 204" data-dx="40" data-x="990" data-tilt="-4" alt="tv" />
+          <img class="tv" src="images/tv-cat-1.png" style="--w: 196" data-dx="820" data-x="1190" data-tilt="3" alt="tv" />
+          <img class="tv tv-phone" src="images/tv-me-3.png" style="--w: 178; --pw: 87" data-px="186" data-order="4" data-dx="200" data-x="1060" data-tilt="6" alt="tv" />
+          <img class="tv" src="images/tv-cat-4.png" style="--w: 187" data-dx="360" data-x="1210" data-tilt="-6" alt="tv" />
+          <img class="tv" src="images/tv-me-1.png" style="--w: 170" data-dx="520" data-x="970" data-tilt="8" alt="tv" />
+          <img class="tv" src="images/tv-cat-3.png" style="--w: 183" data-dx="620" data-x="1130" data-tilt="-3" alt="tv" />
+          <img class="tv tv-phone" src="images/tv-me-5.png" style="--w: 162; --pw: 90" data-px="42" data-order="3" data-dx="100" data-x="1050" data-tilt="-8" alt="tv" />
+          <img class="tv tv-phone" src="images/tv-cat-0.png" style="--w: 174; --pw: 98" data-px="26" data-order="0" data-dx="280" data-x="1220" data-tilt="4" alt="tv" />
+          <img class="tv tv-phone" src="images/tv-me-2.png" style="--w: 157; --pw: 116" data-px="248" data-order="2" data-dx="440" data-x="1000" data-tilt="2" alt="tv" />
+          <img class="tv tv-phone" src="images/tv-cat-5.png" style="--w: 170; --pw: 92" data-px="140" data-order="1" data-dx="1210" data-x="1150" data-tilt="-5" alt="tv" />
+          <img class="tv" src="images/tv-me-4.png" style="--w: 153" data-dx="1035" data-x="1090" data-tilt="7" alt="tv" />
+          <img class="tv" src="images/tv-cat-2.png" style="--w: 149" data-dx="580" data-x="1180" data-tilt="-2" alt="tv" />
+          <!-- desktop only -->
+          <img class="tv" src="images/tv-me-1.png" style="--w: 160" data-dx="30" data-x="1000" data-tilt="5" alt="tv" />
+          <img class="tv" src="images/tv-cat-0.png" style="--w: 165" data-dx="180" data-x="1100" data-tilt="-4" alt="tv" />
+          <img class="tv" src="images/tv-me-2.png" style="--w: 150" data-dx="340" data-x="1050" data-tilt="3" alt="tv" />
+          <img class="tv" src="images/tv-cat-3.png" style="--w: 170" data-dx="500" data-x="1150" data-tilt="-6" alt="tv" />
+        </div>
+      </section>
+
+
+      <!-- ===== SCENE 3: TOOLS ===== -->
+      <section class="scene" id="tools">
+
+        <div class="group" id="tools-title-group">
+          <img class="layer float float-1" id="tools-title" src="images/tools-title.png" alt="Things I use" />
+        </div>
+
+        <div class="group" id="tools-card">
+          <img class="layer" id="tools-board" src="images/tools-board.png" alt="" />
+          <p class="tools-text">The main tools I use to design, create and bring my ideas to life</p>
+
+          <div class="tools-guide" id="guide-box">
+            <p class="guide">
+              <span class="for-keys">Use the arrow keys to move the cat. Collect all the tools and don't let the deadlines catch you!</span>
+              <span class="for-touch">Use the arrow buttons to move the cat. Collect all the tools and don't let the deadlines catch you!</span>
+            </p>
+            <a class="replay" id="replay" href="#">replay&gt;&gt;</a>
+            <p class="score">Tools: <span id="score">0</span> / 5</p>
+          </div>
+        </div>
+
+        <div class="group" id="game-group">
+          <img class="layer" id="game" src="images/game.png" alt="" />
+
+          <img class="layer tool" id="tool-ps" src="images/tool-ps.png" alt="Photoshop" />
+          <img class="layer tool" id="tool-ai" src="images/tool-ai.png" alt="Illustrator" />
+          <img class="layer tool" id="tool-ae" src="images/tool-ae.png" alt="After Effects" />
+          <img class="layer tool" id="tool-blender" src="images/tool-blender.png" alt="Blender" />
+          <img class="layer tool" id="tool-figma" src="images/tool-figma.png" alt="Figma" />
+
+          <img class="monster" id="monster-1" src="images/monster.png" alt="deadline" />
+          <img class="monster" id="monster-2" src="images/monster.png" alt="deadline" />
+          <img class="monster" id="monster-3" src="images/monster.png" alt="deadline" />
+          <img class="monster" id="monster-4" src="images/monster.png" alt="deadline" />
+
+          <img id="game-cat" src="images/game-cat.png" alt="cat" />
+        </div>
+
+
+        <!-- desktop -->
+        <div class="group desk-only" id="tools-hud">
+          <p class="hud-lead">The main tools I use to design, create and bring my ideas to life</p>
+
+          <div class="hud">
+            <p class="hud-label">tools</p>
+            <p class="hud-score"><span id="score-big">0</span>/5</p>
+            <p class="hud-help">arrow keys = move<br />dodge the deadlines!</p>
+            <p class="hud-note" id="tool-note">Eat a tool to see what I use it for.</p>
+            <a class="hud-replay" id="replay-hud" href="#">replay&gt;&gt;</a>
+          </div>
+        </div>
+
+        <!-- iPad -->
+        <div class="pad">
+          <button class="pad-button" id="pad-up">&#9650;</button>
+          <button class="pad-button" id="pad-left">&#9664;</button>
+          <button class="pad-button" id="pad-right">&#9654;</button>
+          <button class="pad-button" id="pad-down">&#9660;</button>
+        </div>
+
+        <!-- phone -->
+        <div class="phone-art">
+          <img class="m-layer float float-1" src="images/m-tools-title.png" style="left: calc(41 * var(--u)); top: calc(153.5 * var(--u)); width: calc(296.5 * var(--u));" alt="Things I use">
+          <img class="m-layer" src="images/m-tools-board.png" style="left: calc(51.75 * var(--u)); top: calc(376.5 * var(--u)); width: calc(291.5 * var(--u));" alt="">
+          <p class="tools-text" id="tools-text-phone">The main tools I use to design, create and bring my ideas to life</p>
+          <p id="tools-guide-phone">Hop on a laptop for the best game experience!</p>
+
+          <div class="tool-row">
+            <img src="images/tool-ps.png" alt="Photoshop" />
+            <img src="images/tool-ai.png" alt="Illustrator" />
+            <img src="images/tool-ae.png" alt="After Effects" />
+            <img src="images/tool-blender.png" alt="Blender" />
+            <img src="images/tool-figma.png" alt="Figma" />
+          </div>
+        </div>
+
+        <img class="layer float float-5 mobile-clouds" src="images/works-clouds.png" alt="" />
+      </section>
+
+
+      <!-- ===== SCENE 4: WORKS ===== -->
+      <section class="scene" id="works">
+
+        <div class="group" id="works-title-group">
+          <img class="layer float float-2" id="works-circle" src="images/works-circle.png" alt="" />
+          <img class="layer float float-1" id="works-title" src="images/works-title.png" alt="My works" />
+        </div>
+
+        <div class="group" id="works-card">
+          <img class="layer" id="works-board" src="images/works-board.png" alt="" />
+          <div class="works-text">
+            <p>Each colorful square holds one of my projects.</p>
+            <p>Hover over a square to make it pop up, then click it to open the work!</p>
+          </div>
+        </div>
+
+        <!-- phone -->
+        <div class="phone-art">
+          <img class="m-layer float float-1" src="images/m-works-title.png" style="left: calc(78 * var(--u)); top: calc(80.5 * var(--u)); width: calc(218.2 * var(--u));" alt="My works">
+        </div>
+
+
+        <nav class="group desk-only" id="works-index">
+          <a class="work-link" id="link-1" href="#"><span class="num">01</span>My First Illustration</a>
+          <a class="work-link" id="link-2" href="#"><span class="num">02</span>Abstract Video</a>
+          <a class="work-link" id="link-3" href="#"><span class="num">03</span>Self Portrait Movie</a>
+          <a class="work-link" id="link-4" href="#"><span class="num">04</span>Meownagement</a>
+          <a class="work-link" id="link-5" href="#"><span class="num">05</span>The Siren's Call</a>
+          <a class="work-link" id="link-6" href="#"><span class="num">06</span>The Happily Ever After</a>
+          <a class="work-link" id="link-7" href="#"><span class="num">07</span>In Due Time</a>
+          <p class="works-hint"><span class="for-keys">hover a name or a square, click to open</span><span class="for-touch">tap to open</span></p>
+        </nav>
+
+        <div class="group" id="board-group">
+          <div class="works-stage">
+            <img id="board-base" src="images/board-base.png" alt="" />
+
+            <img class="tile" id="tile-1" src="images/tile-1.png" style="left: 35.93%; top: 4.55%; width: 20.80%;" alt="" />
+            <img class="tile" id="tile-2" src="images/tile-3.png" style="left: 54.43%; top: 11.06%; width: 21.28%;" alt="" />
+            <img class="tile" id="tile-3" src="images/tile-2.png" style="left: 23.29%; top: 18.35%; width: 23.58%;" alt="" />
+            <img class="tile" id="tile-4" src="images/tile-4.png" style="left: 75.00%; top: 18.35%; width: 21.75%;" alt="" />
+            <img class="tile" id="tile-5" src="images/tile-5.png" style="left: 65.84%; top: 35.45%; width: 24.65%;" alt="" />
+            <img class="tile" id="tile-6" src="images/tile-6.png" style="left: 29.08%; top: 45.41%; width: 27.84%;" alt="" />
+            <img class="tile" id="tile-7" src="images/tile-7.png" style="left: 53.90%; top: 56.94%; width: 28.61%;" alt="" />
+
+            <svg class="tile-hit" viewBox="0 0 1692 1275">
+              <polygon id="hit-1" points="611,184 741,61 948,116 956,125 954,144 839,272 621,208" />
+              <polygon id="hit-2" points="924,282 1041,144 1265,205 1277,218 1273,236 1175,377 934,305" />
+              <polygon id="hit-3" points="554,237 788,313 786,334 643,492 399,403 399,383" />
+              <polygon id="hit-4" points="1366,240 1383,238 1629,309 1632,330 1559,491 1539,494 1275,409 1276,383" />
+              <polygon id="hit-5" points="1233,457 1248,455 1525,547 1524,572 1431,772 1404,770 1120,665 1120,638" />
+              <polygon id="hit-6" points="673,583 946,678 958,690 956,712 798,942 510,825 496,812 501,786" />
+              <polygon id="hit-7" points="1069,729 1391,850 1389,875 1264,1140 1248,1140 917,994 918,967" />
+            </svg>
+          </div>
+        </div>
+
+        <img class="layer float float-5 bottom-clouds cloud-left-half" src="images/works-clouds.png" alt="" />
+        <img class="layer float float-5 bottom-clouds cloud-right-half" src="images/works-clouds.png" alt="" />
+
+        <div id="work-popup">
+          <div class="popup-window">
+            <div class="popup-bar">
+              <span id="popup-title">Work 01</span>
+              <a id="popup-close" href="#">X</a>
+            </div>
+            <div class="popup-body">
+              <div class="popup-video" id="popup-video"></div>
+              <div class="popup-about" id="popup-about"></div>
+
+              <p class="popup-text">Coming soon...</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ===== SCENE 5: CONTACT ===== -->
+      <section class="scene" id="contact">
+
+        <address class="contact-info">
+          <div class="info-col" id="col-address">
+            <h3 class="type">Address</h3>
+            <p class="type">702 Nguyen Van Linh Boulevard, Tan Hung Ward, Ho Chi Minh City</p>
+          </div>
+
+          <div class="info-col">
+            <h3 class="type">Studio</h3>
+            <p class="studio">
+              <svg class="bug-svg studio-bug" viewBox="13 64 69 80">
+          <g class="bug-closed">
+            <path d="M45.48,112.68c.17,3.95-3.4,5.86-7.04,6.1-.52-1.44-1.53-2.62-2.9-3.24-3.07-1.41-6.59.21-7.58,3.34s1.05,6.53,4.31,7.09,6.42-1.94,6.46-5.4c2.22-.08,4.88.36,6.4,2.06.76.84,1.35,1.88,1.55,3.03.3,1.75.39,3.46.54,5.23v2.75c.02,1.79-.6,4.27-2.15,5.25-1.26.81-2.88,1.27-4.41.96-5.58-1.13-10.6-4.05-14.46-8.21-3.88-4.22-6.39-9.51-7.11-15.18-1.3-10.12,3.08-20.16,11.39-26.03,1.78,1.46,3.44,2.41,5.62,3.09,3.46,1.09,7.03,1.57,10.66,1.48.03,1.35-.06,2.64-.4,3.91-1,3.79-4.42,4.39-8.03,4.06-.79-1.94-2.55-3.25-4.64-3.41-1.77-.13-3.45.49-4.6,1.82-1.68,1.92-1.86,4.68-.43,6.76s4.03,2.94,6.45,2.07c2.26-.81,3.8-3.1,3.59-5.58,1.95-.3,3.84.46,4.94,2.1C44.81,108.5,45.38,110.56,45.48,112.68Z"/>
+            <path d="M61.64,89.9c-1.01,1.21-3.05,2.06-4.55,2.6-2.78,1-5.63,1.55-8.57,1.81-4.3.37-8.7-.09-12.71-1.67-1.66-.66-3.23-1.49-4.6-2.71,2.57-1.69,5.25-2.87,8.22-3.68l-2.97-6.27c-2.15.28-4.11-1.16-4.44-3.27s1.16-4.23,3.37-4.48c1.84-.24,3.46.79,4.13,2.42s.11,3.6-1.42,4.66l3.11,6.54c1.66-.28,3.18-.46,4.81-.46,1.76-.03,3.47.07,5.23.39l2.85-6c-1.59-1.27-1.94-3.51-.87-5.19s3.18-2.26,4.97-1.43,2.66,2.85,2.06,4.74-2.48,3.05-4.55,2.64l-2.68,5.59C56.09,86.92,58.93,88.12,61.64,89.9Z"/>
+            <path d="M48.9,137.58c-.54-3.47-.89-6.84-1.09-10.3l-.2-3.4-.13-3.44-.11-3.8v-12.79s.07-3.02.07-3.02l.15-4.99.06-.83,1.49-.1c4.11-.28,8.6-1.12,12-3.51.46-.32.83-.64,1.14-1.08l2.42,1.9,2.49,2.5c2.96,3.33,5,7.31,6.08,11.64-2.57-.29-5,.92-6,3.27-.86,2.02-.48,4.18.91,5.76s3.53,2.23,5.54,1.69c-.19,1.85-.76,3.46-1.3,5.16-1.07,3.41-2.78,6.5-5.23,9.14-3.38,3.63-7.68,6.32-12.42,7.81C52.91,139.78,50.03,139.27,48.9,137.58ZM63.47,101.88c0-3.05-2.47-5.52-5.51-5.52s-5.52,2.47-5.52,5.52,2.47,5.51,5.52,5.51S63.47,104.92,63.47,101.88ZM64.71,123.89c0-3.04-2.47-5.51-5.51-5.51s-5.52,2.47-5.52,5.51,2.47,5.51,5.52,5.51S64.71,126.94,64.71,123.89Z"/>
+          </g>
+          <g class="bug-open">
+            <path d="M55.06,139.99c-4.26.85-9.24.73-12.98.22-2.52-.35-4.22-2.75-3.73-5.25l8.08-40.89c1.21.25,2.15-.05,2.15-.05l9.44,41.42C58.5,137.52,57.15,139.57,55.06,139.99Z"/>
+            <path d="M45.72,94.02c-.12,1.5-.61,5.36-1.24,6.5-1.89,3.37-5.24,3.07-8.54,1.84-.26-2.06-1.58-3.77-3.5-4.45-1.63-.58-3.35-.41-4.77.57-2.04,1.42-2.9,4.01-2.08,6.37s3.04,3.85,5.53,3.63c2.32-.2,4.33-2,4.75-4.44,1.91.21,3.49,1.42,4.11,3.28.66,1.99.68,4.11.24,6.17-.82,3.83-4.65,4.75-8.11,4.05-.14-1.52-.79-2.89-1.92-3.84-2.53-2.14-6.22-1.48-7.94,1.27s-.64,6.53,2.28,7.89,6.5-.22,7.39-3.53c2.1.49,4.49,1.59,5.49,3.6.5,1.01.8,2.16.7,3.3-.15,1.76-.49,3.43-.79,5.16l-.68,2.64c-.44,1.72-1.64,3.93-3.33,4.49-1.39.45-3.02.47-4.38-.21-4.94-2.51-8.93-6.59-11.5-11.56-2.59-5.03-3.62-10.75-2.89-16.37,1.31-10.03,8.08-17.66,17.33-21.17C31.87,89.21,36.79,93.78,45.72,94.02Z"/>
+            <path d="M61.83,88.82c-.99,1.17-2.97,2-4.42,2.52-2.69.97-5.46,1.51-8.32,1.75-4.17.37-8.43-.08-12.32-1.62-1.61-.63-3.13-1.43-4.47-2.62,2.5-1.64,5.1-2.79,7.98-3.57l-2.88-6.08c-2.09.27-3.98-1.12-4.3-3.17s1.11-4.11,3.26-4.35c1.78-.22,3.36.77,4,2.35s.11,3.49-1.37,4.52l3.01,6.34c1.61-.27,3.09-.45,4.67-.45,1.71-.02,3.37.07,5.07.38l2.77-5.82c-1.54-1.23-1.88-3.39-.84-5.03s3.08-2.19,4.81-1.39,2.59,2.77,2,4.6-2.41,2.96-4.42,2.56l-2.59,5.43C56.44,85.93,59.19,87.1,61.83,88.82Z"/>
+            <path d="M62.71,89.21l2.3,1.24,2.9,1.79c3.52,2.49,6.35,5.82,8.38,9.72-2.43.34-4.37,2.09-4.73,4.59-.3,2.15.57,4.14,2.23,5.32s3.78,1.29,5.49.28c.27,1.82.14,3.51.05,5.27-.16,3.54-.99,6.92-2.61,10.04-2.23,4.3-5.55,7.94-9.55,10.51-1.17.76-3.02,1.07-4.49.6-.74-.23-1.32-.8-1.61-1.52-1.2-2.93-2.22-5.83-3.16-8.84l-1-3.22-.95-3.27-1.01-3.63-3.07-12.29-.66-2.91-1.07-4.83-.9-4.17S58.46,92.6,62.71,89.21ZM66.21,100.02c-.74-2.93-3.6-4.7-6.4-3.97s-4.48,3.71-3.75,6.63c.74,2.93,3.6,4.7,6.4,3.97S66.94,102.94,66.21,100.02ZM72.64,120.87c-.73-2.93-3.59-4.7-6.39-3.97s-4.48,3.71-3.75,6.63c.73,2.93,3.6,4.7,6.4,3.97S73.37,123.79,72.64,120.87Z"/>
+          </g>
+        </svg>
+              <span class="type">Epic Bugs</span>
+            </p>
+          </div>
+
+          <div class="info-col">
+            <h3 class="type">Contact</h3>
+            <p class="type">(+84) 868731948</p>
+            <p class="type">s4224895@rmit.edu.vn</p>
+          </div>
+
+          <div class="info-col">
+            <h3 class="type">giahan.nk</h3>
+            <p class="icons">
+              <img src="images/icon-facebook.png" alt="Facebook" />
+              <img src="images/icon-instagram.png" alt="Instagram" />
+            </p>
+          </div>
+        </address>
+
+        <div class="group" id="contact-title-group">
+          <img class="layer float float-2" id="contact-circle" src="images/contact-circle.png" alt="" />
+          <div class="float float-2" id="contact-letters">
+            <img class="letter" src="images/letter-1.png" style="left: -0.26%; top: 14.37%; width: 16.16%;" alt="C" />
+            <img class="letter" src="images/letter-2.png" style="left: 15.29%; top: 20.28%; width: 14.00%;" alt="O" />
+            <img class="letter" src="images/letter-3.png" style="left: 27.84%; top: 17.72%; width: 16.34%;" alt="N" />
+            <img class="letter" src="images/letter-4.png" style="left: 44.73%; top: 8.70%; width: 12.97%;" alt="T" />
+            <img class="letter" src="images/letter-5.png" style="left: 54.71%; top: 9.59%; width: 14.70%;" alt="A" />
+            <img class="letter" src="images/letter-6.png" style="left: 71.15%; top: 2.95%; width: 14.38%;" alt="C" />
+            <img class="letter" src="images/letter-7.png" style="left: 86.69%; top: 0.03%; width: 12.96%;" alt="T" />
+          </div>
+        </div>
+
+        <img class="layer float float-5 bottom-clouds cloud-left-half" src="images/contact-clouds.png" alt="" />
+        <img class="layer float float-5 bottom-clouds cloud-right-half" src="images/contact-clouds.png" alt="" />
+      </section>
+
+    </main>
+
+
+    <!-- ===== LOADING SCREEN ===== -->
+    <div id="loading">
+      <img class="page-bg" src="images/bg.png" alt="" />
+      <div class="loading-box">
+        <img class="layer" id="loading-back" src="images/loading-back.png" alt="" />
+        <div id="loading-fill"></div>
+        <img class="layer" id="loading-outline" src="images/loading-outline.png" alt="" />
+        <img class="layer" id="loading-cat" src="images/loading-cat.png" alt="" />
+      </div>
+    </div>
+
+
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div id="frame"></div>
+      <img id="frame-buttons" src="images/frame-buttons.png" alt="" />
+
+      <a id="logo" href="#home" data-scene="1">Dahan.com</a>
+
+      <!-- desktop -->
+      <nav id="menu">
+        <span id="pill"></span>
+        <a class="menu-link active" href="#home" data-scene="1">Home</a>
+        <a class="menu-link" href="#about" data-scene="2">About</a>
+        <a class="menu-link" href="#tools" data-scene="3">Tools</a>
+        <a class="menu-link" href="#works" data-scene="4">Works</a>
+        <a class="menu-link" href="#contact" data-scene="5">Contact</a>
+      </nav>
+
+      <!-- phone + iPad -->
+      <a id="bug-button" href="#" aria-label="menu">
+        <svg class="bug-svg" viewBox="13 64 69 80">
+          <g class="bug-closed">
+            <path d="M45.48,112.68c.17,3.95-3.4,5.86-7.04,6.1-.52-1.44-1.53-2.62-2.9-3.24-3.07-1.41-6.59.21-7.58,3.34s1.05,6.53,4.31,7.09,6.42-1.94,6.46-5.4c2.22-.08,4.88.36,6.4,2.06.76.84,1.35,1.88,1.55,3.03.3,1.75.39,3.46.54,5.23v2.75c.02,1.79-.6,4.27-2.15,5.25-1.26.81-2.88,1.27-4.41.96-5.58-1.13-10.6-4.05-14.46-8.21-3.88-4.22-6.39-9.51-7.11-15.18-1.3-10.12,3.08-20.16,11.39-26.03,1.78,1.46,3.44,2.41,5.62,3.09,3.46,1.09,7.03,1.57,10.66,1.48.03,1.35-.06,2.64-.4,3.91-1,3.79-4.42,4.39-8.03,4.06-.79-1.94-2.55-3.25-4.64-3.41-1.77-.13-3.45.49-4.6,1.82-1.68,1.92-1.86,4.68-.43,6.76s4.03,2.94,6.45,2.07c2.26-.81,3.8-3.1,3.59-5.58,1.95-.3,3.84.46,4.94,2.1C44.81,108.5,45.38,110.56,45.48,112.68Z"/>
+            <path d="M61.64,89.9c-1.01,1.21-3.05,2.06-4.55,2.6-2.78,1-5.63,1.55-8.57,1.81-4.3.37-8.7-.09-12.71-1.67-1.66-.66-3.23-1.49-4.6-2.71,2.57-1.69,5.25-2.87,8.22-3.68l-2.97-6.27c-2.15.28-4.11-1.16-4.44-3.27s1.16-4.23,3.37-4.48c1.84-.24,3.46.79,4.13,2.42s.11,3.6-1.42,4.66l3.11,6.54c1.66-.28,3.18-.46,4.81-.46,1.76-.03,3.47.07,5.23.39l2.85-6c-1.59-1.27-1.94-3.51-.87-5.19s3.18-2.26,4.97-1.43,2.66,2.85,2.06,4.74-2.48,3.05-4.55,2.64l-2.68,5.59C56.09,86.92,58.93,88.12,61.64,89.9Z"/>
+            <path d="M48.9,137.58c-.54-3.47-.89-6.84-1.09-10.3l-.2-3.4-.13-3.44-.11-3.8v-12.79s.07-3.02.07-3.02l.15-4.99.06-.83,1.49-.1c4.11-.28,8.6-1.12,12-3.51.46-.32.83-.64,1.14-1.08l2.42,1.9,2.49,2.5c2.96,3.33,5,7.31,6.08,11.64-2.57-.29-5,.92-6,3.27-.86,2.02-.48,4.18.91,5.76s3.53,2.23,5.54,1.69c-.19,1.85-.76,3.46-1.3,5.16-1.07,3.41-2.78,6.5-5.23,9.14-3.38,3.63-7.68,6.32-12.42,7.81C52.91,139.78,50.03,139.27,48.9,137.58ZM63.47,101.88c0-3.05-2.47-5.52-5.51-5.52s-5.52,2.47-5.52,5.52,2.47,5.51,5.52,5.51S63.47,104.92,63.47,101.88ZM64.71,123.89c0-3.04-2.47-5.51-5.51-5.51s-5.52,2.47-5.52,5.51,2.47,5.51,5.52,5.51S64.71,126.94,64.71,123.89Z"/>
+          </g>
+          <g class="bug-open">
+            <path d="M55.06,139.99c-4.26.85-9.24.73-12.98.22-2.52-.35-4.22-2.75-3.73-5.25l8.08-40.89c1.21.25,2.15-.05,2.15-.05l9.44,41.42C58.5,137.52,57.15,139.57,55.06,139.99Z"/>
+            <path d="M45.72,94.02c-.12,1.5-.61,5.36-1.24,6.5-1.89,3.37-5.24,3.07-8.54,1.84-.26-2.06-1.58-3.77-3.5-4.45-1.63-.58-3.35-.41-4.77.57-2.04,1.42-2.9,4.01-2.08,6.37s3.04,3.85,5.53,3.63c2.32-.2,4.33-2,4.75-4.44,1.91.21,3.49,1.42,4.11,3.28.66,1.99.68,4.11.24,6.17-.82,3.83-4.65,4.75-8.11,4.05-.14-1.52-.79-2.89-1.92-3.84-2.53-2.14-6.22-1.48-7.94,1.27s-.64,6.53,2.28,7.89,6.5-.22,7.39-3.53c2.1.49,4.49,1.59,5.49,3.6.5,1.01.8,2.16.7,3.3-.15,1.76-.49,3.43-.79,5.16l-.68,2.64c-.44,1.72-1.64,3.93-3.33,4.49-1.39.45-3.02.47-4.38-.21-4.94-2.51-8.93-6.59-11.5-11.56-2.59-5.03-3.62-10.75-2.89-16.37,1.31-10.03,8.08-17.66,17.33-21.17C31.87,89.21,36.79,93.78,45.72,94.02Z"/>
+            <path d="M61.83,88.82c-.99,1.17-2.97,2-4.42,2.52-2.69.97-5.46,1.51-8.32,1.75-4.17.37-8.43-.08-12.32-1.62-1.61-.63-3.13-1.43-4.47-2.62,2.5-1.64,5.1-2.79,7.98-3.57l-2.88-6.08c-2.09.27-3.98-1.12-4.3-3.17s1.11-4.11,3.26-4.35c1.78-.22,3.36.77,4,2.35s.11,3.49-1.37,4.52l3.01,6.34c1.61-.27,3.09-.45,4.67-.45,1.71-.02,3.37.07,5.07.38l2.77-5.82c-1.54-1.23-1.88-3.39-.84-5.03s3.08-2.19,4.81-1.39,2.59,2.77,2,4.6-2.41,2.96-4.42,2.56l-2.59,5.43C56.44,85.93,59.19,87.1,61.83,88.82Z"/>
+            <path d="M62.71,89.21l2.3,1.24,2.9,1.79c3.52,2.49,6.35,5.82,8.38,9.72-2.43.34-4.37,2.09-4.73,4.59-.3,2.15.57,4.14,2.23,5.32s3.78,1.29,5.49.28c.27,1.82.14,3.51.05,5.27-.16,3.54-.99,6.92-2.61,10.04-2.23,4.3-5.55,7.94-9.55,10.51-1.17.76-3.02,1.07-4.49.6-.74-.23-1.32-.8-1.61-1.52-1.2-2.93-2.22-5.83-3.16-8.84l-1-3.22-.95-3.27-1.01-3.63-3.07-12.29-.66-2.91-1.07-4.83-.9-4.17S58.46,92.6,62.71,89.21ZM66.21,100.02c-.74-2.93-3.6-4.7-6.4-3.97s-4.48,3.71-3.75,6.63c.74,2.93,3.6,4.7,6.4,3.97S66.94,102.94,66.21,100.02ZM72.64,120.87c-.73-2.93-3.59-4.7-6.39-3.97s-4.48,3.71-3.75,6.63c.73,2.93,3.6,4.7,6.4,3.97S73.37,123.79,72.64,120.87Z"/>
+          </g>
+        </svg>
+      </a>
+
+      <nav id="mobile-menu">
+        <a href="#home" data-scene="1">Home</a>
+        <a href="#about" data-scene="2">About</a>
+        <a href="#tools" data-scene="3">Tools</a>
+        <a href="#works" data-scene="4">Works</a>
+        <a href="#contact" data-scene="5">Contact</a>
+
+        <!-- phone + iPad -->
+        <div class="menu-settings">
+          <button class="setting-btn music-toggle" type="button">music: <span>ON</span></button>
+          <button class="setting-btn sfx-toggle" type="button">sfx: <span>ON</span></button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ===== SETTINGS ===== -->
+    <div id="settings">
+      <div class="settings-bar">
+        <button class="setting-btn music-toggle" type="button">music: <span>ON</span></button>
+        <button class="setting-btn sfx-toggle" type="button">sfx: <span>ON</span></button>
+      </div>
+      <button id="settings-btn" type="button" aria-label="settings">
+        <svg class="gear" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M83.0,41.9 L93.5,43.4 L93.5,56.6 L83.0,58.1 L79.1,67.6 L85.4,76.1 L76.1,85.4 L67.6,79.1 L58.1,83.0 L56.6,93.5 L43.4,93.5 L41.9,83.0 L32.4,79.1 L23.9,85.4 L14.6,76.1 L20.9,67.6 L17.0,58.1 L6.5,56.6 L6.5,43.4 L17.0,41.9 L20.9,32.4 L14.6,23.9 L23.9,14.6 L32.4,20.9 L41.9,17.0 L43.4,6.5 L56.6,6.5 L58.1,17.0 L67.6,20.9 L76.1,14.6 L85.4,23.9 L79.1,32.4 Z" />
+          <circle cx="50" cy="50" r="13" />
+        </svg>
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
