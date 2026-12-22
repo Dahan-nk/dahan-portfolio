@@ -1617,6 +1617,26 @@ header a {
     display: block;
   }
 
+  /* home */
+  #dahan,
+  #swoosh,
+  #star4-a,
+  #star5,
+  #star4-b {
+    margin-top: calc(-25 * var(--u));
+  }
+
+  #heart,
+  #me {
+    margin-top: calc(-100 * var(--u));
+  }
+
+  #cat,
+  #portfolio,
+  #start {
+    margin-top: calc(-75 * var(--u));
+  }
+
 
   #about-card,
   #cloud-left {
