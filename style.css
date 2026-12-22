@@ -198,7 +198,6 @@ header a {
 /* ===== 5) SCENE 1: HOME ===== */
 
 #cloud-under { left: 84.55%; top: 58.45%; width: 15.45%; }
-#board       { left: 8.78%;  top: 9.52%;  width: 81.04%; }
 #swoosh      { left: 15.45%; top: 26.37%; width: 79.44%; }
 #dahan       { left: 19.44%; top: 19.43%; width: 65.07%; }
 #star4-a     { left: 15.90%; top: 28.81%; width: 8.92%; }
@@ -219,6 +218,7 @@ header a {
   font-size: calc(66 * var(--u));
   line-height: 1;
   white-space: nowrap;
+  color: var(--cream);
 }
 
 .start-button {
@@ -1248,7 +1248,6 @@ header a {
     top: calc(50vh - 660 * var(--base-u));
   }
 
-  #home-art #board,
   #home-art .clouds,
   #home-art #cloud-under {
     display: none;
