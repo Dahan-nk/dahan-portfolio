@@ -211,9 +211,10 @@ header a {
 
 #portfolio {
   position: absolute;
-  left: 51.7%;
-  top: 73.3%;
-  transform: translate(-50%, -50%);
+  left: 42.26%;
+  width: 18.99%;
+  top: calc(73.3% - 33 * var(--u));
+  text-align: center;
   font-family: var(--font);
   font-size: calc(66 * var(--u));
   line-height: 1;
@@ -1055,14 +1056,22 @@ header a {
   display: none;
 }
 
-#bug-button:hover .bug-closed,
 .menu-open #bug-button .bug-closed {
   display: none;
 }
 
-#bug-button:hover .bug-open,
 .menu-open #bug-button .bug-open {
   display: inline;
+}
+
+@media (hover: hover) {
+  #bug-button:hover .bug-closed {
+    display: none;
+  }
+
+  #bug-button:hover .bug-open {
+    display: inline;
+  }
 }
 
 #mobile-menu {
@@ -1497,6 +1506,18 @@ header a {
   }
 
   /* home */
+  #portfolio-phone {
+    left: calc(111 * var(--u));
+    top: calc(510 * var(--u));
+    width: calc(181.5 * var(--u));
+    margin: 0;
+    text-align: center;
+    font-family: var(--font);
+    font-size: calc(44 * var(--u));
+    line-height: 1;
+    color: var(--cream);
+  }
+
   #start-phone {
     left: calc(111 * var(--u));
     top: calc(557.5 * var(--u));
