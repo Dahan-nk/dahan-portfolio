@@ -1649,6 +1649,14 @@ header a {
     display: block;
   }
 
+  /* contact: skip button sits under the address */
+  .skip-btn {
+    position: absolute;
+    left: 0;
+    top: calc(100% + 40 * var(--u));
+    font-size: calc(30 * var(--u));
+  }
+
   /* home */
   #dahan,
   #swoosh,
