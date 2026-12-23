@@ -191,8 +191,11 @@ for (let i = 0; i < typeBoxes.length; i++) {
   pause = 250;
 }
 
+const skipBtn = document.getElementById("skip-type");
+
 function typeContact() {
   clearTimeout(typeTimer);
+  skipBtn.classList.remove("done");
 
   for (let i = 0; i < words.length; i++) {
     words[i].classList.remove("typed");
@@ -204,10 +207,26 @@ function typeContact() {
       words[count].classList.add("typed");
       count = count + 1;
       typeTimer = setTimeout(typeNext, waits[count]);
+    } else {
+      skipBtn.classList.add("done");
     }
   }
   typeTimer = setTimeout(typeNext, 400);
 }
+
+// skip => show all the text right away
+skipBtn.addEventListener("click", function () {
+  clearTimeout(typeTimer);
+  for (let i = 0; i < words.length; i++) {
+    words[i].classList.add("typed");
+  }
+  skipBtn.classList.add("done");
+  playSound(clickSound);
+});
+
+skipBtn.addEventListener("mouseenter", function () {
+  playSound(hoverSound);
+});
 
 // ===== CONTACT =====
 const contactLetters = document.querySelectorAll("#contact-letters .letter");
